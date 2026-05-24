@@ -1,16 +1,18 @@
-## Hi there 👋
+# Samuel Alves
 
-<!--
-**samu4alves/samu4alves** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Desenvolvedor Python · Entusiasta de tecnologia · Builder**
 
-Here are some ideas to get you started:
+Autodidata com perfil analítico e foco em construir coisas que funcionam de verdade.
+Aprendo resolvendo problemas reais — não seguindo tutoriais passivamente.
+Se existe um problema, meu instinto é decompô-lo e programar uma solução.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## Stack
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+
+---
+
+*"Aprendo construindo. Se funciona, entendi. Se quebra, aprendi mais."*
